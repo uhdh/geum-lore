@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>그믐 — 세계관 | 달이 지는 밤의 방들</title>
+<meta name="description" content="달골, 달지기, 우물의 달. 픽셀 룸 이스케이프 『그믐』의 세계관 공식 페이지"/>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/neodgm/neodgm-webfont@latest/neodgm.css"/>
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body data-world="yin">
+
+<canvas id="sky"></canvas>
+
+<nav>
+  <span class="nav-logo">그믐</span>
+  <div class="nav-links">
+    <a href="#world">세계관</a>
+    <a href="#story">이야기</a>
+    <a href="#cast">인물</a>
+    <a href="#rooms">여덟 방</a>
+    <a href="#worlds">음과 양</a>
+    <a href="#play">플레이</a>
+  </div>
+  <button id="world-toggle" title="제방을 흔들어 세계를 뒤집기">
+    <span class="toggle-icon"></span>
+    <span class="toggle-text">세계 뒤집기</span>
+  </button>
+</nav>
+
+<header class="hero">
+  <canvas id="hero-canvas" width="960" height="420"></canvas>
+  <div class="hero-text">
+    <p class="badge">COLOR SORT · ROOM ESCAPE · PIXEL</p>
+    <h1>그 민</h1>
+    <p class="tagline">달이 지는 밤의 방들</p>
+    <p class="hero-desc">
+      지도에도 없는 산골, 달골.<br/>
+      할머니의 장례를 마치고 돌아온 손자가<br/>
+      밤마다 방마다 갇힌 기억을 풀어내는 이야기.
+    </p>
+    <div class="hero-cta">
+      <a class="btn primary" href="https://uhdh.github.io/geum-game/" target="_blank" rel="noopener">웹판 플레이하기</a>
+      <a class="btn ghost" href="#world">세계관 읽기</a>
+    </div>
+  </div>
+  <div class="scroll-hint">아래로</div>
+</header>
+
+<main>
+
+<section id="world" class="reveal">
+  <h2>세계관 — 달골과 달지기</h2>
+  <div class="lore-grid">
+    <article class="card">
+      <h3>우물의 달</h3>
+      <p>
+        달골의 우물에는 달이 떠 있다. 하늘의 달이 아니다.
+        그것은 이승과 저승 사이, 삼도천을 건너지 못한 혼들이
+        머무는 <em>등불</em>이다. 등불이 꺼지는 날, 마을의 밤은 끝난다.
+      </p>
+    </article>
+    <article class="card">
+      <h3>달지기</h3>
+      <p>
+        달골 김씨는 대대로 소리 없는 직책을 세습한다.
+        매년 그믐밤, 우물가 달집에서 제를 올려
+        혼들이 길을 잃지 않게 지키는 사람 —
+        마을 사람들은 그저 <em>제사 지내는 집</em>이라고만 알았다.
+      </p>
+    </article>
+    <article class="card">
+      <h3>그믐조각</h3>
+      <p>
+        제를 지내며 쌓인 기억은 조각으로 응축된다.
+        조각 다섯 개가 달 틀에 박히면, 그믐달은 보름이 되고
+        머문 혼은 마침내 <em>건너갈 자격</em>을 얻는다.
+        달지기의 진짜 임무는 이 조각을 물에 띄우는 일이다.
+      </p>
+    </article>
+    <article class="card">
+      <h3>제방</h3>
+      <p>
+        작은 방울 소리는 세계의 경계를 흔든다.
+        제방을 흔들면 같은 방이 <em>이승(양)과 저승(음)</em>으로 뒤집힌다.
+        한쪽에만 있는 물건, 한쪽에서만 켜지는 촛불 —
+        두 세계를 오가야만 풀리는 자물쇠가 있다.
+      </p>
+    </article>
+  </div>
+</section>
+
+<section id="story" class="reveal">
+  <h2>이야기</h2>
+  <div class="story-flow">
+    <div class="story-step">
+      <span class="step-num">01</span>
+      <p>장례를 마친 지호는 유언장을 받아 20년 만에 고향으로 돌아온다.</p>
+    </div>
+    <div class="story-step">
+      <span class="step-num">02</span>
+      <p>「사당을 정리하고, 그믐밤까지 달집을 차려라. 우물의 달이 지기 전에.」</p>
+    </div>
+    <div class="story-step">
+      <span class="step-num">03</span>
+      <p>낡은 제방을 주운 순간, 방이 어둡게 뒤집힌다. 저승의 방에는 어린 시절의 그림자가 서 있다.</p>
+    </div>
+    <div class="story-step">
+      <span class="step-num">04</span>
+      <p>방마다 숨겨진 단서를 풀어 그믐조각 다섯 개를 모은다. 조각이 차오를수록 진실이 드러난다.</p>
+    </div>
+    <div class="story-step">
+      <span class="step-num">05</span>
+      <p>보름달이 뜬 달집에서, 달이 물었다. <em>너는 어디로 가겠니.</em></p>
+    </div>
+  </div>
+  <p class="spoiler-note">※ 사당 깊은 곳의 봉인 칸, 그리고 세 개의 결말은 직접 확인하세요.</p>
+</section>
+
+<section id="cast" class="reveal">
+  <h2>인물</h2>
+  <div class="cast-grid">
+    <article class="cast-card">
+      <div class="cast-icon icon-jiho"></div>
+      <h3>김지호</h3>
+      <p class="cast-role">주인공 · 30대</p>
+      <p>20년 만에 달골로 돌아온 손자. 자신이 왜 이곳에 돌아왔는지, 아무것도 기억하지 못한다.</p>
+    </article>
+    <article class="cast-card">
+      <div class="cast-icon icon-halmeoni"></div>
+      <h3>순덕 할머니</h3>
+      <p class="cast-role">마지막 달지기</p>
+      <p>게임 시작 시점에 방금 장례를 치른 사람. 일기장과 유언으로만 등장하며, 모든 비밀의 잠금장치였다.</p>
+    </article>
+    <article class="cast-card">
+      <div class="cast-icon icon-rabbit"></div>
+      <h3>달토끼</h3>
+      <p class="cast-role">이승과 저승의 문지기</p>
+      <p>말을 하지 않는다. 대신 방아를 두드려 길을 알려준다. 달그락, 달그락. 그 리듬이 단서다.</p>
+    </article>
+    <article class="cast-card">
+      <div class="cast-icon icon-father"></div>
+      <h3>아버지</h3>
+      <p class="cast-role">달골을 떠난 자</p>
+      <p>유일하게 마을을 탈출한 사람. 우물 깊은 곳에 편지를 남겼다. 그가 알고 있던 '남는 길'이 있다.</p>
+    </article>
+    <article class="cast-card">
+      <div class="cast-icon icon-shadow"></div>
+      <h3>작은 그림자</h3>
+      <p class="cast-role">저승의 방에 서 있는 아이</p>
+      <p>음의 세계에서만 보이는 실루엣. 인형을 바라보고, 촛대를 가리킨다. 그림자는 말 대신 위치로 답한다.</p>
+    </article>
+  </div>
+</section>
+
+<section id="rooms" class="reveal">
+  <h2>여덟 개의 방</h2>
+  <p class="section-sub">마당에서 시작해, 어떤 순서로든 들어설 수 있다. 단, 모든 조각을 모아야 달집의 문이 열린다.</p>
+  <div class="room-grid">
+    <article class="room-card"><span class="room-glyph">시</span><h3>사랑채</h3><p>멈춘 벽시계와 유언장. 할아버지가 떠난 시각이 첫 열쇠다.</p></article>
+    <article class="room-card"><span class="room-glyph">안</span><h3>안채</h3><p>어린 시절의 방. 오방색 인형과, 저승에서만 켜지는 촛불.</p></article>
+    <article class="room-card"><span class="room-glyph">헛</span><h3>헛간</h3><p>서툰 톱니장치가 쌓인 창고. 우물로 내려갈 준비를 하게 된다.</p></article>
+    <article class="room-card"><span class="room-glyph">부</span><h3>부엌</h3><p>아궁이에 불을 지피고, 실제 예법대로 제상을 차린다. 어동서육.</p></article>
+    <article class="room-card"><span class="room-glyph">사</span><h3>사당</h3><p>제물 저울과 오행 배관. 맨 아래 봉인 칸에는 이야기의 핵심이 잠겨 있다.</p></article>
+    <article class="room-card"><span class="room-glyph">우</span><h3>우물</h3><p>달토끼의 리듬과 두 세계의 빛. 허리띠가 있으면 더 깊이 내려갈 수 있다.</p></article>
+    <article class="room-card"><span class="room-glyph">별</span><h3>우물 속</h3><p>저승의 물. 아버지의 편지와, 별로 이어진 강이 있다.</p></article>
+    <article class="room-card final"><span class="room-glyph">달</span><h3>달집</h3><p>조각 다섯을 박고, 방아 다섯 번. 달이 마지막 질문을 건넨다.</p></article>
+  </div>
+</section>
+
+<section id="worlds" class="reveal">
+  <h2>음과 양 — 같은 방의 두 얼굴</h2>
+  <p class="section-sub">아래 두 카드는 게임 안의 같은 안채다. 위의 <b>세계 뒤집기</b>를 눌러 직접 넘겨보세요.</p>
+  <div class="world-compare">
+    <article class="world-card yang-card">
+      <h3>양 — 이승</h3>
+      <p class="world-pal yang-swatch"><span></span><span></span><span></span><span></span><span></span></p>
+      <p>탁한 세피아빛의 현실. 먼지가 앉은 가구, 차가운 아궁이, 흐릿한 종이. 살아 있는 사람의 기억이 잠든 색이다.</p>
+      <ul><li>낮과 등불의 색</li><li>제사 준비와 물건의 원형</li><li>소리가 마르고 담백하다</li></ul>
+    </article>
+    <article class="world-card yin-card">
+      <h3>음 — 저승</h3>
+      <p class="world-pal yin-swatch"><span></span><span></span><span></span><span></span><span></span></p>
+      <p>남청과 청록의 심야. 사물이 떠 있고, 촛불이 혼자 켜져 있으며, 아이의 그림자가 벽에 서 있다. 기억이 잠든 곳이다.</p>
+      <ul><li>우물의 달이 밝아지는 색</li><li>그림자와 영혼의 층</li><li>방아 소리가 물에 부딪힌다</li></ul>
+    </article>
+  </div>
+</section>
+
+<section id="play" class="reveal">
+  <h2>플레이</h2>
+  <div class="play-grid">
+    <article class="play-card">
+      <h3>웹판 — 지금 바로</h3>
+      <p>브라우저에서 즉시 플레이. 모바일 홈 화면에 추가하면 앱처럼 실행되고, 오프라인에서도 동작한다.</p>
+      <a class="btn primary" href="https://uhdh.github.io/geum-game/" target="_blank" rel="noopener">uhdh.github.io/geum-game</a>
+    </article>
+    <article class="play-card">
+      <h3>데스크톱판 — Godot 4</h3>
+      <p>스팀 출시 준비판. 업적 15종, 수집품 10개, 전체화면·설정·일시정지를 갖췄다. 스팀 워크플로우 문서 포함.</p>
+      <span class="btn disabled">Steam — 준비 중</span>
+    </article>
+  </div>
+  <div class="spoiler-box">
+    <h3>엔딩 3종 — 클릭해서 열어보기 <small>(스포일러)</small></h3>
+    <details>
+      <summary>엔딩 A — 건너가는 자</summary>
+      <p>조각 다섯을 달 틀에 박고 물에 띄운다. 달은 사라지고, 할머니와 지호는 함께 삼도천을 건넌다. 등불은 꺼지지만 아침이 온다.</p>
+    </details>
+    <details>
+      <summary>엔딩 B — 머무는 자</summary>
+      <p>조각을 다시 우물에 넣는다. 달은 남고, 지호는 다음 달지기가 된다. 내년 그믐밤, 또 다른 그가 제를 지은다.</p>
+    </details>
+    <details>
+      <summary>히든 엔딩 C — 토끼</summary>
+      <p>방아를 쥔 손은 사람의 손. 달토끼는 첫 달지기, 가문의 시조였다. 「달골의 달은 내가 시작했고 — 네가 끝냈다.」</p>
+    </details>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <p>그믐 — 달이 지는 밤의 방들 · 픽셀 룸 이스케이프</p>
+  <p><a href="https://uhdh.github.io/geum-game/">웹판</a> · <a href="https://github.com/uhdh/geum-game">소스</a> · 폰트 Neo둥근모 (OFL)</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
